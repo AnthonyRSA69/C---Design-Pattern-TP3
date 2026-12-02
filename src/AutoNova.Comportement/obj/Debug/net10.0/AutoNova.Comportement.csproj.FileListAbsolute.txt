@@ -1,0 +1,11 @@
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\bin\Debug\net10.0\AutoNova.Comportement.deps.json
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\bin\Debug\net10.0\AutoNova.Comportement.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\bin\Debug\net10.0\AutoNova.Comportement.pdb
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\AutoNova.Comportement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\AutoNova.Comportement.AssemblyInfoInputs.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\AutoNova.Comportement.AssemblyInfo.cs
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\AutoNova.Comportement.csproj.CoreCompileInputs.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\AutoNova.Comportement.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\refint\AutoNova.Comportement.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\AutoNova.Comportement.pdb
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP3\tp3-comportement-depart\depart\src\AutoNova.Comportement\obj\Debug\net10.0\ref\AutoNova.Comportement.dll

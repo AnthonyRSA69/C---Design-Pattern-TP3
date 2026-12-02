@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AutoNova.Comportement/1.0.0": {
+        "runtime": {
+          "AutoNova.Comportement.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AutoNova.Comportement/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
